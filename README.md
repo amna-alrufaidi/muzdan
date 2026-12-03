@@ -1,61 +1,116 @@
-# MUZDAN — Event Services Platform
+# MUZDAN
+### Bilingual Event Services Marketplace Platform
+**Graduation Project | Web Application**
 
-**Graduation Project | Bilingual Web Application**
+## 1. Project Overview
 
-## Overview
+MUZDAN is a bilingual web-based platform developed to centralize event-related services and connect customers with service providers through a unified digital marketplace. The platform enables users to explore, compare, and book services for different occasions, reducing the need to search across multiple sources.
 
-MUZDAN is a bilingual web-based platform designed to bring event-related services together in one place. It connects customers with service providers and supports service discovery, provider information, booking requests, payment workflows, and communication through a centralized platform.
+The system provides dedicated functionalities for customers, service providers, and administrators, supporting service discovery, booking management, payment workflows, communication, and administrative operations.
 
-The system includes three main user roles: customers, service providers, and administrators.
+## 2. Problem Statement
 
-## Main Features
+Event planning often requires searching across multiple platforms and contacting different service providers individually. This process can be time-consuming and makes it difficult to compare available services and manage reservations.
 
-- Arabic and English interfaces
-- User registration, login, and account access
-- Event service categories, search, filtering, and service details
-- Service-provider registration and profile management
-- Service packages and availability management
-- Booking and booking-history pages
-- Payment page with bank-transfer receipt upload
-- Customer-provider messaging and service ratings
-- Administrator and service-provider dashboards
+MUZDAN addresses this problem by providing a centralized platform where customers can discover event services and interact with providers, while businesses can present and manage their services through a digital interface.
 
-## Technology Stack
+## 3. System Features
 
-- PHP
-- MySQL
-- HTML, CSS, JavaScript
-- XAMPP and phpMyAdmin for local development
+- **User Authentication:** Registration, login, and account management.
+- **Service Browsing:** Explore event services by category.
+- **Search and Filtering:** Find services based on available classifications and filters.
+- **Service Details:** View service descriptions, images, prices, and provider information.
+- **Provider Registration:** Allow service providers to create accounts and manage their profiles.
+- **Service Management:** Manage service packages, descriptions, and availability.
+- **Booking Management:** Submit and manage service booking requests.
+- **Payment Workflow:** Provide payment options and support bank transfer receipt uploads.
+- **Messaging:** Facilitate communication between customers and service providers.
+- **Ratings and Reviews:** Enable customers to submit service feedback.
+- **Admin Dashboard:** Support administrative management of users and service providers.
+- **Bilingual Interface:** Support Arabic and English interfaces.
 
-## My Contribution
+## 4. User Roles
 
-As a member of the graduation project team, I contributed to system analysis and architecture, database design and integration, and the implementation of key application components. My assigned tasks included:
+### Customers
+- Register and log in.
+- Browse and search for event services.
+- View service details and provider information.
+- Submit booking requests.
+- Complete the payment workflow.
+- Communicate with service providers.
+- Submit ratings and reviews.
 
-- Designing the system's three-tier architecture.
-- Designing, implementing, and integrating the database with the web pages.
+### Service Providers
+- Register as service providers.
+- Manage provider profiles.
+- Add and update service packages.
+- Manage available dates.
+- Review booking requests.
+- Communicate with customers.
+
+### Administrators
+- Access the administration interface.
+- Manage user accounts.
+- Review service provider registrations.
+- Monitor platform operations.
+
+## 5. Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| PHP | Server-side development |
+| MySQL | Relational database management |
+| HTML | Web page structure |
+| CSS | User interface styling |
+| JavaScript | Client-side functionality |
+| XAMPP | Local development environment |
+| phpMyAdmin | Database administration |
+
+## 6. System Architecture and Design
+
+The platform follows a three-tier architecture consisting of the presentation layer, application layer, and database layer.
+
+System analysis and design included:
+- Use Case Diagrams
+- Use Case Descriptions
+- Entity Relationship Diagram (ERD)
+- Activity Diagrams
+- Sequence Diagrams
+
+## 7. My Contribution
+
+As a member of the graduation project team, I contributed to system analysis, architecture, database development, and implementation of key application components.
+
+My responsibilities included:
+
+- Designing the three-tier system architecture.
+- Designing and implementing the database and integrating it with web pages.
 - Developing the booking page.
-- Developing the payment page, including bank-transfer receipt upload.
-- Developing the service-provider registration page.
+- Developing the payment page with bank transfer receipt upload functionality.
+- Developing the service provider registration page.
 - Developing the administrator login page.
-- Preparing use-case analysis and supporting project documentation.
+- Preparing system analysis documentation and Use Case diagrams.
+- Contributing to the organization and formatting of the graduation project report.
 
-## Local Setup
+## 8. Development and Testing
 
-1. Install XAMPP and start Apache and MySQL.
-2. Place the project folder inside the XAMPP `htdocs` directory.
-3. Create a MySQL database named `muzdan` using phpMyAdmin.
-4. Configure the database connection in `db.php`, or set the environment variables shown in `.env.example`.
-5. Add the required database tables and sample data before running the application. The database export (`.sql`) is not included in this repository.
-6. Open `http://localhost/Muzdan/` in a browser (adjust the folder name if you rename it).
+The project development process included requirements analysis, system design, implementation, integration, and testing.
 
-## Repository Notes
+The project report documents functional testing, usability testing, user interface testing, and operational testing.
 
-- The original project report and visual documentation can be added under `docs/`.
-- The `uploads/` directory is intentionally kept empty. User-submitted files from the original local project were excluded from this public package.
-- This repository contains the project source files; it does not include a database dump or production payment-gateway credentials.
+## 9. Project Documentation
+
+The complete graduation project report includes the system analysis, requirements, design diagrams, implementation details, and testing documentation.
+
+[View MUZDAN Project Report (PDF)](MuzdanProject.pdf)
+
+## 10. Repository Contents
+
+This repository contains the MUZDAN application source files and graduation project documentation. The application is intended to be configured and run in a local PHP and MySQL development environment.
 
 ---
 
-**Project Type:** Graduation Project
-**Domain:** Event Services Marketplace
-**Languages:** Arabic and English
+**Project Name:** MUZDAN  
+**Project Type:** Graduation Project  
+**Application:** Bilingual Web Platform  
+**Development Team:** Graduation Project Team
